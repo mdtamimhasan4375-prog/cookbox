@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout · CookBox Daily</title><meta name="description" content="Plan summary, delivery details, promo codes, gift cards and secure payment.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23e85d1f'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Georgia'>C</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="checkout"><div id="site-header"></div><main>
+<section class="section"><div class="wrap" id="coMain">
+ <p class="eyebrow">Checkout</p><h1 style="font-size:clamp(2.2rem,5vw,3.6rem)">Almost dinner</h1>
+ <div class="steps-bar"><span></span><span></span><span></span></div>
+ <div class="grid2" style="align-items:start">
+  <div>
+   <div class="card card-pad" id="coStep1"><h3>Step 1 · Your box</h3>
+    <p class="muted">Review the meals on the right. Remove anything you have changed your mind about, or head back to the menu to swap.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="toStep2" type="button">Continue to delivery</button>
+    <a class="btn ghost" href="menu.html">Change meals</a></div></div>
+
+   <div class="card card-pad" id="coStep2" style="display:none"><h3>Step 2 · Delivery</h3>
+    <label for="coDate">Delivery day</label><select id="coDate"></select>
+    <label for="coWindow">Time window</label>
+    <select id="coWindow"><option>7am – 9am</option><option>9am – 11am</option><option>11am – 1pm</option><option>1pm – 3pm</option><option selected>3pm – 5pm</option><option>5pm – 7pm</option><option>7pm – 9pm</option></select>
+    <label for="coName">Full name</label><input id="coName" autocomplete="name">
+    <label for="coEmail">Email for delivery updates</label><input id="coEmail" type="email" autocomplete="email">
+    <label for="coAddress">Street address</label><input id="coAddress" autocomplete="street-address">
+    <label for="coCity">Town / city</label><input id="coCity" autocomplete="address-level2">
+    <label for="coPostcode">Postcode</label><input id="coPostcode" autocomplete="postal-code">
+    <p class="ok small" id="coPcOk"></p><p class="err" id="coErr2"></p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="toStep3" type="button">Continue to payment</button>
+    <button class="btn ghost" id="backStep1" type="button">Back</button></div></div>
+
+   <div class="card card-pad" id="coStep3" style="display:none"><h3>Step 3 · Payment</h3>
+    <label for="promoCode">Promo code</label>
+    <div style="display:flex;gap:10px"><input id="promoCode" style="flex:1" autocomplete="off"><button class="btn ghost" id="applyPromo" type="button">Apply</button></div>
+    <p class="err" id="promoErr"></p>
+    <label for="giftCode">Gift card code</label>
+    <div style="display:flex;gap:10px"><input id="giftCode" style="flex:1" autocomplete="off"><button class="btn ghost" id="applyGift" type="button">Apply</button></div>
+    <p class="err" id="giftErr"></p>
+    <label for="cardName">Name on card</label><input id="cardName" autocomplete="cc-name">
+    <label for="cardNumber">Card number</label><input id="cardNumber" inputmode="numeric" autocomplete="cc-number">
+    <div class="grid2" style="gap:14px"><div><label for="cardExpiry">Expiry MM/YY</label><input id="cardExpiry" inputmode="numeric" autocomplete="cc-exp"></div>
+    <div><label for="cardCvc">Security code</label><input id="cardCvc" inputmode="numeric" autocomplete="cc-csc"></div></div>
+    <p class="err" id="coErr3"></p>
+    <button class="btn" id="placeOrder" type="button" style="width:100%">Place order</button>
+    <button class="btn ghost" id="backStep2" type="button" style="width:100%;margin-top:10px">Back to delivery</button>
+    <p class="small muted">Payments are processed over an encrypted connection. Card details are never stored on this device. Your subscription renews weekly until you skip, pause or cancel.</p></div>
+  </div>
+  <div class="card card-pad" id="coSummary"></div>
+ </div>
+</div></section>
+</main><div id="site-footer"></div>
+<script src="app.js"></script></body></html>

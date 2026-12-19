@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gift Cards · CookBox Daily</title><meta name="description" content="Send a CookBox Daily gift card by email, valid 24 months.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23e85d1f'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Georgia'>C</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="gift"><div id="site-header"></div><main>
+<section class="section"><div class="wrap">
+ <p class="eyebrow">Gift cards</p><h1 style="font-size:clamp(2.4rem,5vw,4rem)">Give someone<br>their evenings back</h1>
+ <div class="grid2" style="margin-top:32px;align-items:start">
+  <form class="card card-pad" id="giftForm">
+   <h3>Choose an amount</h3>
+   <div class="gift-amounts">
+    <button type="button" class="choice" data-gift-amt="25">$25</button>
+    <button type="button" class="choice on" data-gift-amt="50">$50</button>
+    <button type="button" class="choice" data-gift-amt="75">$75</button>
+    <button type="button" class="choice" data-gift-amt="100">$100</button>
+   </div>
+   <label for="giftCustom">Or a custom amount ($10–$500)</label><input id="giftCustom" type="number" min="10" max="500" step="1">
+   <label for="giftTo">Recipient name</label><input id="giftTo" autocomplete="off">
+   <label for="giftEmail">Recipient email</label><input id="giftEmail" type="email" autocomplete="off">
+   <label for="giftFrom">Your name</label><input id="giftFrom" autocomplete="name">
+   <label for="giftMsg">Message (optional)</label><textarea id="giftMsg" rows="3"></textarea>
+   <label for="giftDate">Delivery date</label><input id="giftDate" type="date">
+   <p class="err" id="giftErr"></p>
+   <button class="btn" type="submit" style="width:100%">Create gift card</button>
+   <p class="small muted">Delivered by email on your chosen date. Valid 24 months, spendable across multiple boxes, balance always visible in the account.</p>
+  </form>
+  <div>
+   <div class="band" style="border-radius:28px"><p class="eyebrow" style="color:var(--gold)">CookBox Daily gift card</p>
+   <p class="price-big" style="color:#fff8ec" id="giftPreviewAmt">$50.00</p>
+   <p class="muted">Dinner decided, ingredients measured — for whoever you are thinking of right now.</p></div>
+   <img src="images/1098592.jpg" alt="Baked cheesecake slice with strawberry" style="border-radius:26px;height:270px;width:100%;object-fit:cover;margin-top:22px">
+   <div id="giftResult" style="margin-top:22px"></div>
+  </div>
+ </div>
+</div></section>
+</main><div id="site-footer"></div>
+<script src="app.js"></script></body></html>

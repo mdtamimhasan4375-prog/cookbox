@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create Account · CookBox Daily</title><meta name="description" content="Create a CookBox Daily account and claim 40% off your first box.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23e85d1f'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Georgia'>C</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="signup"><div id="site-header"></div><main>
+<section class="section"><div class="wrap"><div class="auth card card-pad">
+ <p class="eyebrow">First box 40% off</p><h2>Create your account</h2>
+ <p class="muted">Two minutes now, calmer dinners all week. You also start with 250 CookCoins.</p>
+ <form id="signupForm">
+  <label for="suName">Full name</label><input id="suName" autocomplete="name">
+  <label for="suEmail">Email</label><input id="suEmail" type="email" autocomplete="email">
+  <label for="suPass">Password (8+ characters)</label><input id="suPass" type="password" autocomplete="new-password">
+  <label for="suPass2">Repeat password</label><input id="suPass2" type="password" autocomplete="new-password">
+  <label for="suDiet">Dietary preference</label>
+  <select id="suDiet"><option>No preference</option><option>Vegetarian</option><option>Vegan</option><option>Calorie-conscious</option><option>High-protein</option><option>Family-friendly</option></select>
+  <label for="suHouse">Household size</label>
+  <select id="suHouse"><option value="1">1 person</option><option value="2" selected>2 people</option><option value="3">3 people</option><option value="4">4 people</option><option value="5">5 people</option><option value="6">6 people</option></select>
+  <label style="font-weight:600"><input type="checkbox" id="suTerms" style="width:auto;margin-right:8px">I agree to the <a href="policies.html#terms" style="text-decoration:underline">terms</a> and <a href="policies.html#privacy" style="text-decoration:underline">privacy policy</a></label>
+  <p class="err" id="suErr"></p>
+  <button class="btn" type="submit" style="width:100%">Create account</button>
+ </form>
+ <p class="small muted" style="text-align:center;margin-top:16px">Already cooking with us? <a href="login.html" style="text-decoration:underline">Log in</a></p>
+</div></div></section>
+</main><div id="site-footer"></div>
+<script src="app.js"></script></body></html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>This Week's Menu · CookBox Daily</title><meta name="description" content="24 weekly recipes with dietary filters, cook times and nutrition.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23e85d1f'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Georgia'>C</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="menu"><div id="site-header"></div><main>
+<section class="section"><div class="wrap">
+ <p class="eyebrow">Weekly menu</p><h1 style="font-size:clamp(2.4rem,5vw,4rem)">What's cooking?</h1>
+ <p class="lead">Choose the recipes for your box. Change your mind anytime before Tuesday 11:59pm — your picks save automatically.</p>
+ <div class="choice-row" style="margin-top:22px">
+  <button class="choice on" data-week="this">This week</button>
+  <button class="choice" data-week="next">Next week</button>
+ </div>
+ <div class="toolbar">
+  <div><label for="menuSearch">Search recipes or ingredients</label><input id="menuSearch" type="search" autocomplete="off"></div>
+  <div style="flex:0 1 230px"><label for="menuSort">Sort by</label>
+   <select id="menuSort"><option value="featured">Most cooked</option><option value="time">Quickest first</option>
+   <option value="cal">Lowest calories</option><option value="rating">Highest rated</option><option value="name">Name A–Z</option></select></div>
+ </div>
+ <div id="catChips" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+ <p class="muted" id="menuCount" style="margin:18px 0"></p>
+ <div class="grid3" id="menuGrid"></div>
+ <div id="menuBoxBar"></div>
+</div></section>
+</main><div id="site-footer"></div>
+<script src="app.js"></script></body></html>
